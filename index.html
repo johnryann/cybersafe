@@ -714,6 +714,10 @@ table.law tbody tr.hit{animation:rowpulse 1.2s ease-out}
 @keyframes lflash{from{opacity:1;transform:scale(.2)}to{opacity:0;transform:scale(1.8)}}
 .ahero.cast{animation:cast .45s ease-out}
 @keyframes cast{0%{transform:none}35%{transform:translateX(10px) scale(1.06,.96)}100%{transform:none}}
+/* fix: Shieldy + his shield bubble stay round and centered on mobile */
+.ahero .hc{width:78px;height:84px}
+.sbub{left:50%;top:50%;right:auto;bottom:auto;width:112px;height:112px;margin:-56px 0 0 -56px}
+@media (max-width:480px){.ahero,.ahero .gchar{width:68px}.ahero .hc{width:68px;height:73px}.sbub{width:96px;height:96px;margin:-48px 0 0 -48px}.plat.p1{left:calc(7% - 14px)}}
 .alives{position:absolute;left:12px;top:10px;z-index:6;font:800 .72rem Figtree,sans-serif;color:#fff;text-shadow:1px 1px 0 #0b1d44,-1px -1px 0 #0b1d44,1px -1px 0 #0b1d44,-1px 1px 0 #0b1d44;letter-spacing:.02em}.alives:empty{display:none}
 .ebub.talk{font-size:.84rem}
 .ebub.talk::after{content:"";position:absolute;right:12px;bottom:-9px;border:6px solid transparent;border-top:8px solid #0b1d44;border-bottom:0}
